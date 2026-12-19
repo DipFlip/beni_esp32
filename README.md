@@ -1,6 +1,6 @@
 # beni_esp32
 
-USB-serial to BLE **Xbox Wireless Controller** (Series X, `0x045E:0x0B13`) bridge for ESP32-C3. Lets a Mac/Linux host send stick and button inputs to an iPhone running the Mondo app to control a Beni robot over Bluetooth.
+USB-serial to BLE **Xbox Wireless Controller** bridge for ESP32-C3. Lets a Mac/Linux host send stick and button inputs to a phone running the Mondo app to control a Beni robot over Bluetooth.
 
 ## Flash (ESP32-C3)
 
@@ -17,7 +17,7 @@ arduino-cli upload --fqbn "$FQBN" -p /dev/cu.usbmodem* firmware
 ## Pair & Drive
 
 1. Keep the ESP32-C3 plugged into your computer over USB-C.
-2. On iPhone, open **Settings → Bluetooth** and pair **`Xbox Wireless Controller`**.
+2. On your phone, open Bluetooth settings and pair **`Xbox Wireless Controller`**.
 3. Open the **Mondo** app connected to Beni (keep it in the foreground).
 4. Start the local browser controller (zero Python dependencies):
 
